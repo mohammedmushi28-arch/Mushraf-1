@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .search-box {
+            margin: 20px auto;
+            width: 300px;
+            padding: 10px;
+            font-size: 16px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+        }
+        .search-btn {
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .search-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>Search for Anything</h1>
+    <form id="searchForm" action="https://getform.io/f/bnlkngmb" method="POST">
+        <input type="text" name="search_query" class="search-box" placeholder="Enter your search..." required>
+        <br>
+        <button type="submit" class="search-btn">Submit Search</button>
+    </form>
+
+    <script>
+        document.getElementById('searchForm').addEventListener('submit', function(event) {
+            // You can add a small check here if you want, e.g., to ensure it's not empty before submission
+            let searchQuery = document.querySelector('[name="search_query"]').value;
+            console.log("User entered: ", searchQuery); // To see the entered text in the console
+        });
+    </script>
+</body>
+</html>
